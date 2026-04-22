@@ -9,7 +9,7 @@ public class Bus extends Vehicle{
 
     public void accelerate(int amount){
         speed = speed + amount;
-        System.out.println(" Bus Current speed: " + speed);
+        System.out.println(" Bus'Current speed after acceleration: " + speed);
     }
 
     public void stop(int carSpeed){

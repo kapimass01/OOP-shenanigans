@@ -8,7 +8,7 @@ public class Sedan extends Vehicle implements Automobile{
 
      public void accelerate(int amount){
         this.speed += amount;
-        System.out.println("Current speed: "+ this.speed);
+        System.out.println("New speed after acceleration: "+ this.speed);
     }
 
     public void stop(int carSpeed){
